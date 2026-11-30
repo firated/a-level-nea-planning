@@ -31,7 +31,7 @@
 
   The main objective of this project is to create an AI chess bot that human players are able to compete against. The AI bot will be capable of playing legal moves and evaluating the best moves/position to play. The program will have difficulty options, where users with varying experiences can play at their level.
 
-- 1.2 Research and Investigation
+#### - 1.2 Research and Investigation
     
   - How chess is played:
     - Movement system:
