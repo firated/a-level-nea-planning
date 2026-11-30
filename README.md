@@ -237,7 +237,7 @@
       - Main Menu:
 
                    +- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -+
-                   | Chessbot                                                                    |
+                   | Chessbot                        Main Menu                                   |
                    + - - - - - - - - - - — - - - - - - - - - - - - - - - - - - - - - - - - - - - +
                    |                                                                             |  
                    |                                                                             |
@@ -268,7 +268,7 @@
 
 
                    +- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -+
-                   | Chessbot                                                                    |
+                   | Chessbot                    Bot Configurations                              |
                    + - - - - - - - - - - — - - - - - - - - - - - - - - - - - - - - - - - - - - - +
                    |                                                                             |  
                    |                                                                             |
@@ -354,3 +354,5 @@
                    |                                                                             |
                    |                                                             [ Reset Stats ] |
                    +-----------------------------------------------------------------—--—--—-----+
+
+        The statistics menu shows every user’s data, which is taken from a local database that displays the user’s overall stats, such as averages, win rates, and match histories.
