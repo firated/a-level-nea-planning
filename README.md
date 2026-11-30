@@ -2,8 +2,8 @@
 ## Planning 
 // Creating an AI chessbot
 
-Section 1: Definition, Investigation and Analysis
-- 1.1 Problem Definition:
+### Section 1: Definition, Investigation and Analysis
+#### - 1.1 Problem Definition:
   
   For my NEA I will be coding an AI bot based on the most popular board game in the world, as well as being played for centuries, called 'Chess'. The game involves a total of 16 pieces, including 8 pawns, 2 rooks, 2 bishops, 2 knights, 1 queen and a king. The main object for a player is to completely surround the king with pieces, where the king has no more legal moves and no way to attack the oppositions piece, leaving no path for the king to move.
 
