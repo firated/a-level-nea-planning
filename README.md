@@ -219,12 +219,22 @@ Section 1: Definition, Investigation and Analysis
     There is a suggestion on animating pieces, different game times (How long each players have to make moves before losing to time), mistake analysis.
     These suggestions are great quality of life improvements that I could add to the software.
 
-- Designing the User Interface
+      
+- Justification for chosen solution:
+  - Design:
+    - Languages:
+        I will mainly use C# to code the chess engine, because it will provide me access to OOP (Object  Oriented Programming), which will allow for easier management of code, providing clean and organised solutions. Above all it’s one of the programming languages that I understand well.
+        SQLite will also be integrated into the code in order to manage database related functions, such as replay, or player statistics.
+        As for IDE, I settle on visual studio community 2026, because it provides me with a XAML interface to design a UI, and for me to playtest my program. It also offers a clean and accessible way of programming the project.
+      
+ 
+  - Designing the User Interface
+    - What kind of UI would you suggest? 
 
-  - What kind of UI would you suggest? 
-
-    Majority of responses agreed to a minimalistic user interface. I will implement a UI with only necessary UI elements of a normal chess game, such as a chess board, timer, buttons for forfeit and draw, and potentially a movement tracker. Other statistic related features will be separated into another menu.
-    - Main Menu:
+      Majority of responses agreed to a minimalistic user interface. I will implement a UI with only necessary UI elements of a normal chess game, such as a chess board, timer, buttons for forfeit and draw, and potentially a movement tracker. Other statistic related features will be separated into another menu.
+      A priority of each design is to maintain simplicity, while allowing anyone to be able to navigate with ease.
+    
+      - Main Menu:
 
                    +- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -+
                    | Chessbot                                                                    |
@@ -251,7 +261,9 @@ Section 1: Definition, Investigation and Analysis
                    |                                                                             |
                    +- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -+
 
-    - Pre-game selections
+        Main menu offers simple options for playing the game, viewing all the statistics gathered from each game, settings to tinker and manage preferences, and a simple exit. Not all options are decided yet, however this is how I will design it for now.
+
+      - Pre-game selections
 
 
 
@@ -261,15 +273,17 @@ Section 1: Definition, Investigation and Analysis
                    |                                                                             |  
                    |                                                                             |
                    |                                                                             |
-                   |                                                                             |
-                   |                                                                             |
                    |       Select Sides:                                                         |
+                   |                                                                             |
                    |       [ White ]      [ Black ]     [ Random ]                               |
                    |                                                                             |
+                   |                                                                             |
                    |       Bot Difficulty:                                                       |
+                   |                                                                             |
                    |       [ Easy  ]      [ Medium ]    [  Hard  ]                               |
                    |                                                                             |
-                   |       Time Control: (approx time 1 min - 10 min)                            |
+                   |       Time Control: (approx time 1 min - 10 min)                            
+                   |                                                                             |
                    |       |————O———————————————————————————————-|                               |
                    |       Slider                                                                | 
                    |                                                                             |
@@ -280,7 +294,9 @@ Section 1: Definition, Investigation and Analysis
                    |                                                                             |
                    +- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -+
 
-    - In-game UI:
+        When users click play, this window will show up where users can select options, such as bot difficulty and duration of each player. Allows for simple Chessbot management.
+
+      - In-game UI:
    
       
                    +— - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -+ 
@@ -308,31 +324,33 @@ Section 1: Definition, Investigation and Analysis
                    |                                                                             |
                    +- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - —+
 
-    - Player Statistics
-   
-                   +-------------------------------------------------------------------+
-                   |  [ < Back ]               STATISTICS                              |
-                   +-------------------------------------------------------------------+
-                   |                                                                   |
-                   |   +--------------------+  +--------------------+  +-------------+ |
-                   |   |   TOTAL GAMES      |  |     WIN RATE       |  |  AVG MOVES  | |
-                   |   |        18          |  |        56%         |  |     34      | |
-                   |   |  10W  |  6L  |  2D |  |  W: 64%  |  B: 43% |  |  Per Match  | |
-                   |   +--------------------+  +--------------------+  +-------------+ |
-                   |                                                                   |
-                   |   BOT DIFFICULTY RECORD                                           |
-                   |   Easy     [###############.....]   6W - 1L - 0D   (86%)          |
-                   |   Medium   [########............]   3W - 3L - 1D   (43%)          |
-                   |   Hard     [#####...............]   1W - 2L - 1D   (25%)          |
-                   |                                                                   |
-                   |   RECENT MATCHES                                                  |
-                   |   23/11/2026  |  White  |  Medium  |  Win (Checkmate)   |  32 mv  |
-                   |   21/11/2026  |  Black  |  Hard    |  Loss (Checkmate)  |  45 mv  |
-                   |   19/11/2026  |  White  |  Easy    |  Loss (Forfeit)    |  18 mv  |
-                   |                                                                   |
-                   |                                                   [ Reset Stats ] |
-                   +-------------------------------------------------------------------+
+        This is the main chess interface, and it only shows the necessary game UI’s, such as the chessboard, turn, move history and buttons to forfeit or draw a game.
 
-      
-  - Justification for chosen solution:
-    
+      - Player Statistics
+   
+                   +---------------------------------------------------------------------------—-+
+                   |  [ < Back ]                      STATISTICS                                 |
+                   +-----------------------------------------------------------------—-—---—-———-+
+                   |                                                                             |
+                   |   +--------------------+     +--------------------+       +-------------+   |
+                   |   |   TOTAL GAMES      |     |     WIN RATE       |       |  AVG MOVES  |   |
+                   |   |        18          |     |        56%         |       |     34      |   |
+                   |   |  10W  |  6L  |  2D |     |  W: 64%  |  B: 43% |       |  Per Match  |   |
+                   |   +--------------------+     +--------------------+       +-------------+   |
+                   |                                                                             |
+                   |                                                                             |
+                   |                                                                             |
+                   |   BOT DIFFICULTY RECORD                                                     |
+                   |   Easy     [###############.....]   6W - 1L - 0D   (86%)                    |
+                   |   Medium   [########............]   3W - 3L - 1D   (43%)                    |
+                   |   Hard     [#####...............]   1W - 2L - 1D   (25%)                    |
+                   |                                                                             | 
+                   |                                                                             |
+                   |                                                                             |
+                   |   RECENT MATCHES                                                            |
+                   |   23/11/2026  |  White  |  Medium  |  Win (Checkmate)   |  32 mv  |         |
+                   |   21/11/2026  |  Black  |  Hard    |  Loss (Checkmate)  |  45 mv  |         |
+                   |   19/11/2026  |  White  |  Easy    |  Loss (Forfeit)    |  18 mv  |         |
+                   |                                                                             |
+                   |                                                             [ Reset Stats ] |
+                   +-----------------------------------------------------------------—--—--—-----+
