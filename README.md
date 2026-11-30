@@ -110,71 +110,71 @@
     As a way to gather information for the development of this software, I will be surveying .. people, who has plenty, some and little to no experience with chess to see their suggestions on things they’d like to see in this software.
     I have surveyed 10 people regarding features, quality of life improvements and suggestions to be implemented into this software.
 
-1. How often do you play chess?
-   - Never
-   - Occasionally
-   - Sometimes
-   - Often
-   - Always
+  1. How often do you play chess?
+     - Never
+     - Occasionally
+     - Sometimes
+     - Often
+     - Always
     
-2. What do you think your level of chess is ? (if you have played)
-   - Beginner
-   - Intermediate
-   - Advanced
-   - Expert
+  2. What do you think your level of chess is ? (if you have played)
+     - Beginner
+     - Intermediate  
+     - Advanced
+     - Expert
     
-3. What’s your preferred way of playing chess? (Software/Physical)
-   - Free Response
+  3. What’s your preferred way of playing chess? (Software/Physical)
+     - Free Response
     
-4. If you play software, where do you play?
-   - Free Response
+  4. If you play software, where do you play?
+     - Free Response
   
-5. What kind of methods would you want for the difficulty?
-   - Optional difficulty (Easy, Medium, Hard)
-   - Tactics-based difficulty (Aggressive, Defensive)
-   - Difficulty Slider
-   - Adaptive difficulty
-   - Combination of each
+  5. What kind of methods would you want for the difficulty?
+     - Optional difficulty (Easy, Medium, Hard)
+     - Tactics-based difficulty (Aggressive, Defensive)
+     - Difficulty Slider
+     - Adaptive difficulty
+     - Combination of each
   
-6. What would you expect from an easy AI difficulty?
-   - Simple/Random moves
-   - Reasonable moves, may miss tactical
-   - Other: Free response
+  6. What would you expect from an easy AI difficulty?
+     - Simple/Random moves
+     - Reasonable moves, may miss tactical
+     - Other: Free response
   
-7. How fast do you expect an AI to make a move?
-   - Less than a second
-   - 1-3 seconds
-   - 3-10 seconds
-   - Varying time to move based on difficulty
+  7. How fast do you expect an AI to make a move?
+     - Less than a second
+     - 1-3 seconds
+     - 3-10 seconds
+     - Varying time to move based on difficulty
   
-8. Would you like a game analysis feature? (Enable stats of each game to be shown)
-   - Yes
-   - No
-   - Maybe
+  8. Would you like a game analysis feature? (Enable stats of each game to be shown)
+     - Yes
+     - No
+     - Maybe
 
-9. What kind of UI would you suggest?
-    - Minimalistic (Chess board and timer)
-    - Feature heavy (Stats and other features)
-    - Other: Free response
+  9. What kind of UI would you suggest?
+      - Minimalistic (Chess board and timer)
+      - Feature heavy (Stats and other features)
+      - Other: Free response
   
-10. Would you like to save your chess games (potential option of replaying moments of your game)
-    - Yes
-    - No
-    - Maybe
+  10. Would you like to save your chess games (potential option of replaying moments of your game)
+      - Yes
+      - No
+      - Maybe
    
-11. Would a beginner friendly option be useful (For teaching basis of game)
-    - Yes
-    - No
-    - Maybe
+  11. Would a beginner friendly option be useful (For teaching basis of game)
+      - Yes
+      - No
+      - Maybe
 
-12. What would be the most useful feature of Chess Bot software?
-    - Free Response
+  12. What would be the most useful feature of Chess Bot software?
+      - Free Response
 
-13. Are there any other features you’d suggest?
-    - Free Response
+  13. Are there any other features you’d suggest?
+      - Free Response
    
 - Responder Background and Preferences
-   - How often do you play chess?
+    - How often do you play chess?
  
      Most of the surveyed individuals play chess once in a while, and there are some that are slightly more avid players.
 
